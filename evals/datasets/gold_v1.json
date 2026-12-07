@@ -1,0 +1,352 @@
+[
+  {
+    "case_id": "prof_delhi_strong",
+    "domain": "education_academia",
+    "resume_text": "Dr. Meera Iyer | meera.iyer@example.edu | +91-9811122233 | New Delhi, India\nSummary\nDedicated Assistant Professor with 6 years of experience in Economics teaching and academic research in New Delhi.\nExperience\nAssistant Professor, Delhi University (2020 - Present)\nTaught 180+ undergraduate and postgraduate students across microeconomics and econometrics courses. Published 12+ Scopus indexed research papers and supervised 15+ student dissertations. Improved course pass rate by 18% through structured Curriculum Design, Pedagogy reforms, and NAAC quality audits.\nLecturer, St. Xavier College (2018 - 2020)\nDelivered 14 hours weekly lectures, coordinated departmental seminars, and mentored 60+ honors students.\nEducation\nPhD in Economics, UGC NET Qualified, M.A Economics\nSkills\nAssistant Professor, PhD, UGC NET, Curriculum Design, Pedagogy, Scopus, NAAC, Research Supervision",
+    "preset_filters": {
+      "domains": ["education_academia"],
+      "target_titles": ["Assistant Professor"],
+      "allowed_work_modes": ["onsite", "hybrid"],
+      "allowed_countries": ["IN"],
+      "allowed_cities": ["New Delhi", "Delhi"],
+      "min_salary": 700000,
+      "undisclosed_salary_policy": "allow",
+      "must_have_keywords": ["PhD", "UGC NET", "Curriculum Design"],
+      "direct_only": true,
+      "strong_match_threshold": 80
+    },
+    "job": {
+      "company": "Indraprastha University",
+      "title": "Assistant Professor - Economics",
+      "domain_category": "education_academia",
+      "location": "New Delhi, Delhi",
+      "country": "IN",
+      "city": "New Delhi",
+      "work_mode": "onsite",
+      "salary_min": 850000,
+      "salary_max": 1200000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Hiring Assistant Professor in Economics in New Delhi. Candidates must hold a PhD and UGC NET qualification with proven Curriculum Design, Pedagogy, NAAC documentation, and Scopus research output."
+    },
+    "expected_verdict": "strong_match",
+    "expected_hard_fail": false
+  },
+  {
+    "case_id": "prof_missing_ugc_net_stretch",
+    "domain": "education_academia",
+    "resume_text": "Rahul Verma | rahul.verma@example.edu | +91-9822233344 | New Delhi, India\nSummary\nAssistant Professor with 4 years of experience in Economics and Curriculum Design.\nExperience\nAssistant Professor, City College (2022 - Present)\nTaught 120+ students and improved pass rate by 12% through Pedagogy updates.\nEducation\nPhD in Economics\nSkills\nAssistant Professor, PhD, Curriculum Design, Pedagogy, NAAC, Scopus",
+    "preset_filters": {
+      "domains": ["education_academia"],
+      "target_titles": ["Assistant Professor"],
+      "allowed_work_modes": ["onsite"],
+      "allowed_countries": ["IN"],
+      "allowed_cities": ["New Delhi"],
+      "must_have_keywords": ["PhD", "UGC NET", "Curriculum Design"],
+      "strong_match_threshold": 80
+    },
+    "job": {
+      "company": "Indraprastha University",
+      "title": "Assistant Professor - Economics",
+      "domain_category": "education_academia",
+      "location": "New Delhi, Delhi",
+      "country": "IN",
+      "city": "New Delhi",
+      "work_mode": "onsite",
+      "salary_min": 850000,
+      "salary_max": 1200000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Assistant Professor role requiring PhD, UGC NET, Curriculum Design, and NAAC documentation."
+    },
+    "expected_verdict": "stretch",
+    "expected_hard_fail": false
+  },
+  {
+    "case_id": "school_teacher_mumbai_strong",
+    "domain": "education_academia",
+    "resume_text": "Priya Nair | priya.nair@example.in | +91-9833344455 | Mumbai, India\nSummary\nExperienced CBSE PGT Mathematics Teacher with 7+ years of experience in classroom instruction and board exam preparation.\nExperience\nPGT Teacher, Kendriya Vidyalaya Mumbai (2019 - Present)\nTaught Mathematics to 240+ senior secondary CBSE students, achieving 98% board pass results and 22% higher distinction scores. Designed annual Curriculum Design plans and led teacher Pedagogy workshops.\nTGT Teacher, DAV Public School (2017 - 2019)\nManaged Classroom Management for 150+ students and organized Olympiad coaching.\nEducation\nM.Sc Mathematics, B.Ed, CTET Qualified\nSkills\nTeacher, PGT Teacher, B.Ed, CTET, CBSE, Curriculum Design, Pedagogy, Classroom Management",
+    "preset_filters": {
+      "domains": ["education_academia"],
+      "target_titles": ["PGT Teacher", "Teacher"],
+      "allowed_work_modes": ["onsite"],
+      "allowed_countries": ["IN"],
+      "allowed_cities": ["Mumbai"],
+      "must_have_keywords": ["B.Ed", "CBSE"],
+      "strong_match_threshold": 80
+    },
+    "job": {
+      "company": "National Public School Mumbai",
+      "title": "PGT Mathematics Teacher",
+      "domain_category": "education_academia",
+      "location": "Mumbai, Maharashtra",
+      "country": "IN",
+      "city": "Mumbai",
+      "work_mode": "onsite",
+      "salary_min": 650000,
+      "salary_max": 900000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Seeking CBSE PGT Teacher in Mumbai with B.Ed, CTET, Curriculum Design, Pedagogy, and Classroom Management skills."
+    },
+    "expected_verdict": "strong_match",
+    "expected_hard_fail": false
+  },
+  {
+    "case_id": "hr_bengaluru_strong",
+    "domain": "human_resources",
+    "resume_text": "Rohan Kulkarni | rohan.hr@example.in | +91-9900011122 | Bengaluru, India\nSummary\nStrategic HR Manager with 7+ years of experience driving HRBP, Payroll, Statutory Compliance, and Talent Acquisition in Bengaluru.\nExperience\nHR Manager, FinServe India (2020 - Present)\nManaged end-to-end Payroll, PF, ESIC, and POSH Statutory Compliance for 450+ employees with 100% audit accuracy. Reduced time-to-hire by 25% across 120+ annual hires via Keka and Darwinbox HRIS automation.\nHRBP, RetailCore (2017 - 2020)\nLed Performance Management, Employee Relations, and Onboarding programs for 300+ staff, improving retention by 14%.\nEducation\nMBA Human Resources, SHRM Certified\nSkills\nHR Manager, HRBP, SHRM, Talent Acquisition, Payroll, Statutory Compliance, POSH, Keka, Darwinbox, Employee Relations",
+    "preset_filters": {
+      "domains": ["human_resources"],
+      "target_titles": ["HR Manager", "HRBP"],
+      "allowed_work_modes": ["hybrid", "onsite"],
+      "allowed_countries": ["IN"],
+      "allowed_cities": ["Bengaluru"],
+      "min_salary": 1200000,
+      "must_have_keywords": ["HRBP", "Payroll", "POSH"],
+      "direct_only": true,
+      "strong_match_threshold": 80
+    },
+    "job": {
+      "company": "Apex FinTech",
+      "title": "HR Manager",
+      "domain_category": "human_resources",
+      "location": "Bengaluru, Karnataka",
+      "country": "IN",
+      "city": "Bengaluru",
+      "work_mode": "hybrid",
+      "salary_min": 1500000,
+      "salary_max": 2000000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Hiring HR Manager in Bengaluru to lead HRBP, Payroll, Statutory Compliance, POSH, Talent Acquisition, and Employee Relations using Keka."
+    },
+    "expected_verdict": "strong_match",
+    "expected_hard_fail": false
+  },
+  {
+    "case_id": "hr_agency_hard_reject",
+    "domain": "human_resources",
+    "resume_text": "Rohan Kulkarni | rohan.hr@example.in | +91-9900011122 | Bengaluru\nSummary\nHR Manager with 7+ years of experience in HRBP, Payroll, POSH.\nExperience\nHR Manager (2019 - Present)\nEducation\nMBA HR\nSkills\nHRBP, Payroll, POSH",
+    "preset_filters": {
+      "domains": ["human_resources"],
+      "allowed_cities": ["Bengaluru"],
+      "direct_only": true
+    },
+    "job": {
+      "company": "QuickHire Staffing Consultancy",
+      "title": "HR Manager",
+      "domain_category": "human_resources",
+      "location": "Bengaluru, Karnataka",
+      "country": "IN",
+      "city": "Bengaluru",
+      "work_mode": "hybrid",
+      "salary_min": 1500000,
+      "salary_max": 2000000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": true,
+      "description_text": "Hiring on behalf of our client for HRBP and Payroll."
+    },
+    "expected_verdict": "reject",
+    "expected_hard_fail": true
+  },
+  {
+    "case_id": "hr_salary_below_floor_hard_reject",
+    "domain": "human_resources",
+    "resume_text": "Rohan Kulkarni | rohan.hr@example.in | +91-9900011122 | Bengaluru\nSummary\nHR Manager\nExperience\nHR Manager (2019 - Present)\nEducation\nMBA\nSkills\nHRBP, Payroll, POSH",
+    "preset_filters": {
+      "domains": ["human_resources"],
+      "min_salary": 1200000
+    },
+    "job": {
+      "company": "SmallCo India",
+      "title": "HR Manager",
+      "domain_category": "human_resources",
+      "location": "Bengaluru, Karnataka",
+      "country": "IN",
+      "city": "Bengaluru",
+      "work_mode": "onsite",
+      "salary_min": 600000,
+      "salary_max": 800000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "HR Manager for Payroll and POSH."
+    },
+    "expected_verdict": "reject",
+    "expected_hard_fail": true
+  },
+  {
+    "case_id": "hr_undisclosed_salary_exclude_hard_reject",
+    "domain": "human_resources",
+    "resume_text": "Rohan Kulkarni | rohan.hr@example.in | +91-9900011122 | Bengaluru\nSummary\nHR Manager\nExperience\nHR Manager (2019 - Present)\nEducation\nMBA\nSkills\nHRBP, Payroll, POSH",
+    "preset_filters": {
+      "domains": ["human_resources"],
+      "undisclosed_salary_policy": "exclude"
+    },
+    "job": {
+      "company": "OpaqueCorp",
+      "title": "HR Manager",
+      "domain_category": "human_resources",
+      "location": "Bengaluru, Karnataka",
+      "country": "IN",
+      "city": "Bengaluru",
+      "work_mode": "onsite",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "HR Manager for HRBP and POSH."
+    },
+    "expected_verdict": "reject",
+    "expected_hard_fail": true
+  },
+  {
+    "case_id": "ca_pune_strong",
+    "domain": "finance_ops",
+    "resume_text": "Siddharth Joshi | sid.ca@example.in | +91-9844455566 | Pune, India\nSummary\nChartered Accountant with 5+ years of experience managing GST, TDS, Auditing, and SAP FICO in Pune.\nExperience\nSenior Accountant, Vanguard Manufacturing (2021 - Present)\nLed monthly GST and TDS filings across 14+ entities totaling INR 80 crore turnover, cutting audit observations by 40%. Automated Tally and SAP FICO reconciliation saving 30+ hours monthly.\nAudit Associate, Desai & Co (2019 - 2021)\nExecuted statutory Auditing for 25+ corporate clients.\nEducation\nCA (Chartered Accountant), B.Com\nSkills\nChartered Accountant, CA, GST, TDS, Tally, SAP FICO, Auditing, Financial Modeling",
+    "preset_filters": {
+      "domains": ["finance_ops"],
+      "target_titles": ["Chartered Accountant", "Accountant"],
+      "allowed_work_modes": ["onsite", "hybrid"],
+      "allowed_countries": ["IN"],
+      "allowed_cities": ["Pune"],
+      "must_have_keywords": ["CA", "GST", "TDS"],
+      "strong_match_threshold": 80
+    },
+    "job": {
+      "company": "Bharat Precision Pvt Ltd",
+      "title": "Chartered Accountant",
+      "domain_category": "finance_ops",
+      "location": "Pune, Maharashtra",
+      "country": "IN",
+      "city": "Pune",
+      "work_mode": "onsite",
+      "salary_min": 1100000,
+      "salary_max": 1500000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Looking for a Chartered Accountant (CA) in Pune experienced in GST, TDS, Auditing, Tally, and SAP FICO."
+    },
+    "expected_verdict": "strong_match",
+    "expected_hard_fail": false
+  },
+  {
+    "case_id": "tech_global_remote_strong",
+    "domain": "tech",
+    "resume_text": "Ananya Verma | ananya.dev@example.com | +91-9123456789 | Bengaluru, India | Remote\nSummary\nFull-Stack Engineer with 5 years of experience designing Python, FastAPI, PostgreSQL, React, and Docker systems.\nExperience\nSenior Software Engineer, CloudLabs (2021 - Present)\nArchitected 18+ FastAPI REST API microservices handling 25,000+ daily requests on PostgreSQL and AWS with 99.9% uptime. Built TypeScript and React dashboards reducing user onboarding time by 35%. Containerized services with Docker and Kubernetes.\nSoftware Engineer, AppCraft (2019 - 2021)\nDeveloped Python backend pipelines and SQL reporting.\nEducation\nB.Tech Computer Science\nSkills\nFull-Stack Engineer, Python, FastAPI, React, TypeScript, PostgreSQL, Docker, Kubernetes, AWS, REST API",
+    "preset_filters": {
+      "domains": ["tech"],
+      "target_titles": ["Full-Stack Engineer", "Backend Engineer"],
+      "allowed_work_modes": ["remote"],
+      "allowed_countries": ["GLOBAL", "IN"],
+      "allowed_cities": ["Bengaluru"],
+      "must_have_keywords": ["Python", "FastAPI", "PostgreSQL"],
+      "strong_match_threshold": 80
+    },
+    "job": {
+      "company": "GlobalAsync Labs",
+      "title": "Full-Stack Engineer",
+      "domain_category": "tech",
+      "location": "Worldwide Remote",
+      "country": "GLOBAL",
+      "city": "Remote",
+      "work_mode": "remote",
+      "salary_min": 80000,
+      "salary_max": 110000,
+      "salary_currency": "USD",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Remote Full-Stack Engineer building Python, FastAPI, PostgreSQL, React, TypeScript, and Docker applications."
+    },
+    "expected_verdict": "strong_match",
+    "expected_hard_fail": false
+  },
+  {
+    "case_id": "tech_wrong_city_onsite_hard_reject",
+    "domain": "tech",
+    "resume_text": "Ananya Verma | ananya.dev@example.com | +91-9123456789 | Bengaluru\nSummary\nFull-Stack Engineer\nExperience\nSoftware Engineer (2020 - Present)\nEducation\nB.Tech\nSkills\nPython, FastAPI, PostgreSQL, React",
+    "preset_filters": {
+      "domains": ["tech"],
+      "allowed_work_modes": ["onsite", "remote"],
+      "allowed_cities": ["Bengaluru"]
+    },
+    "job": {
+      "company": "MumbaiSystems",
+      "title": "Full-Stack Engineer",
+      "domain_category": "tech",
+      "location": "Mumbai, Maharashtra",
+      "country": "IN",
+      "city": "Mumbai",
+      "work_mode": "onsite",
+      "salary_min": 1500000,
+      "salary_max": 2000000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Onsite Mumbai Full-Stack Engineer using Python and FastAPI."
+    },
+    "expected_verdict": "reject",
+    "expected_hard_fail": true
+  },
+  {
+    "case_id": "tech_excluded_keyword_hard_reject",
+    "domain": "tech",
+    "resume_text": "Ananya Verma | ananya.dev@example.com | +91-9123456789 | Remote\nSummary\nFull-Stack Engineer\nExperience\nSoftware Engineer (2020 - Present)\nEducation\nB.Tech\nSkills\nPython, FastAPI, PostgreSQL",
+    "preset_filters": {
+      "domains": ["tech"],
+      "excluded_keywords": ["crypto", "gambling"]
+    },
+    "job": {
+      "company": "ChainSpin",
+      "title": "Backend Engineer",
+      "domain_category": "tech",
+      "location": "Remote",
+      "country": "GLOBAL",
+      "city": "Remote",
+      "work_mode": "remote",
+      "salary_min": 90000,
+      "salary_max": 120000,
+      "salary_currency": "USD",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Build high-throughput crypto trading APIs using Python and FastAPI."
+    },
+    "expected_verdict": "reject",
+    "expected_hard_fail": true
+  },
+  {
+    "case_id": "cross_domain_mismatch_reject",
+    "domain": "education_academia",
+    "resume_text": "Dr. Meera Iyer | meera.iyer@example.edu | +91-9811122233 | New Delhi\nSummary\nAssistant Professor in Economics with 6 years of teaching experience.\nExperience\nAssistant Professor (2020 - Present)\nTaught 180+ students and published 12+ papers.\nEducation\nPhD Economics, UGC NET\nSkills\nCurriculum Design, Pedagogy, Scopus, NAAC",
+    "preset_filters": {
+      "domains": ["all"],
+      "must_have_keywords": ["Python", "Kubernetes", "AWS"],
+      "strong_match_threshold": 80
+    },
+    "job": {
+      "company": "CloudNative Corp",
+      "title": "Staff Kubernetes Engineer",
+      "domain_category": "tech",
+      "location": "Bengaluru, India",
+      "country": "IN",
+      "city": "Bengaluru",
+      "work_mode": "hybrid",
+      "salary_min": 2500000,
+      "salary_max": 3500000,
+      "salary_currency": "INR",
+      "employment_type": "full_time",
+      "is_agency": false,
+      "description_text": "Staff engineer building Python and Kubernetes microservices on AWS."
+    },
+    "expected_verdict": "reject",
+    "expected_hard_fail": false
+  }
+]
